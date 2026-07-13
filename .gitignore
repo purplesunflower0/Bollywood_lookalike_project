@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Uploaded user images
+uploads/
+
+# Large generated files
+embedding.pkl
+filenames.pkl
+*.h5
+
+# Dataset folder (likely huge - thousands of images)
+Bollywood_celeb_face_localized/
+
+# OS/editor junk
+.DS_Store
+.vscode/
